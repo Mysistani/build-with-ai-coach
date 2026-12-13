@@ -1,0 +1,14 @@
+interface:
+  display_name: Build with AI Coach
+  short_description: Build step by step and track your contribution
+  default_prompt: Use $build-with-ai-coach to help me build my project step by step
+    and understand its architecture.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
